@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"windows-2019","message":"version: 20240717.1.0","labelColor":"#008000","color":"#3272d3","namedLogo":"github"}
+{"schemaVersion":1,"label":"windows-2019","message":"version: 20240721.1.0","labelColor":"#FF0000","color":"#3272d3","namedLogo":"github"}
